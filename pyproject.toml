@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Sort camera trap photos and videos: keep the animal clips, set aside the empty triggers."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["opencv-python-headless>=4.5", "numpy>=1.21", "Pillow>=9"]
 keywords = ["camera trap", "wildlife", "megadetector", "ecology", "video", "trail camera"]
 classifiers = [

@@ -23,7 +23,7 @@ Your originals are never touched unless you ask for `--mode move`.
 
 ## Install
 
-Needs Python 3.9 or newer.
+Needs Python 3.10 or newer.
 
 ```
 pip install git+https://github.com/karankt04-png/trapsort
