@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trapsort"
+dynamic = ["version"]
+description = "Sort camera trap photos and videos: keep the animal clips, set aside the empty triggers."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["opencv-python-headless>=4.5", "numpy>=1.21", "Pillow>=9"]
+keywords = ["camera trap", "wildlife", "megadetector", "ecology", "video", "trail camera"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Image Recognition",
+  "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+ai = ["megadetector>=10"]
+dev = ["pytest"]
+
+[project.scripts]
+trapsort = "trapsort.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "trapsort.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["trapsort*"]
