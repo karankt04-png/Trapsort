@@ -26,13 +26,13 @@ Your originals are never touched unless you ask for `--mode move`.
 Needs Python 3.9 or newer.
 
 ```
-pip install git+https://github.com/<you>/trapsort
+pip install git+https://github.com/karankt04-png/trapsort
 ```
 
 For the AI detector (animal / person / vehicle labels via [MegaDetector](https://github.com/agentmorris/MegaDetector)):
 
 ```
-pip install "trapsort[ai] @ git+https://github.com/<you>/trapsort"
+pip install "trapsort[ai] @ git+https://github.com/karankt04-png/trapsort"
 ```
 
 ## Two detectors
